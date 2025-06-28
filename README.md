@@ -16,6 +16,6 @@ Deliverables:
 - Confusion matrix, graphs of predicted vs actual
 
 ## Submit:
-Jupyter Notebook or Python script + PDF Report (3–5 pages)
+Python script + PDF Report (3–5 pages)
 
 ## Estimated time: 2 weeks
